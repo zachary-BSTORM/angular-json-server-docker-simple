@@ -1,0 +1,21 @@
+<h2>Modifier l'utilisateur</h2>
+
+<div *ngIf="user.id">
+<form (ngSubmit)="onUpdate()">
+  <label>Username:</label>
+  <input [(ngModel)]="user.username" name="username" required />
+
+  <label>Email:</label>
+  <input type="email" [(ngModel)]="user.email" name="email" required />
+
+  <label>Password:</label>
+  <input type="password" [(ngModel)]="user.password" name="password" />
+
+  <button type="submit">Mettre à jour</button>
+</form>
+
+  <button type="button" (click)="onCancel()">Annuler</button>
+  
+  <p *ngIf="successMessage" style="color:green;">{{ successMessage }}</p>
+</div>
+

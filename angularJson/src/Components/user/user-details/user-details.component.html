@@ -1,0 +1,11 @@
+<h2>Détails de l'utilisateur</h2>
+
+<div *ngIf="user">
+  <p><strong>ID :</strong> {{ user.id }}</p>
+  <p><strong>Username :</strong> {{ user.username }}</p>
+  <p><strong>Email :</strong> {{ user.email }}</p>
+  <p><strong>Rôle :</strong> {{ user.role }}</p>
+
+  <button (click)="onBack()">Retour à la liste</button>
+  <button (click)="update()">Modifier</button>
+</div>

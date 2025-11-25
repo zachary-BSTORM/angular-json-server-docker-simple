@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "xoeaesbvy6",
+      "username": "admin@mail.com",
+      "email": "admin@mail.com",
+      "password": "admin@mail.com",
+      "role": "user",
+      "token": "eyJpZCI6InhvZWFlc2J2eTYiLCJleHAiOjE3NDg5ODY0NTV9"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Product 1",
+      "description": "Description of Product 1",
+      "price": 1000,
+      "stock": 10,
+      "imageUrl": "https://example.com/product1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Product",
+      "description": "Description of Product 2",
+      "price": 200,
+      "stock": 55,
+      "imageUrl": "https://example.com/product1.jpg"
+    }
+  ]
+}

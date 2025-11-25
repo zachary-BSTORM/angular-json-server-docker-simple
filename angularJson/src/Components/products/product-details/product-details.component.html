@@ -1,0 +1,18 @@
+<div *ngIf="product; else noProduct">
+  <h2>Détails du produit</h2>
+  <p><strong>Nom:</strong> {{ product.name }}</p>
+  <p><strong>Description:</strong> {{ product.description }}</p>
+  <p><strong>Prix:</strong> {{ product.price | currency:'EUR' }}</p>
+  <p><strong>Stock:</strong> {{ product.stock }}</p>
+  <p><strong>Image:</strong></p>
+  <img *ngIf="product.imageUrl" [src]="product.imageUrl" alt="Image de {{ product.name }}" width="200" />
+
+
+  <button (click)="backToList()">Retour à la liste</button>
+</div>
+
+<ng-template #noProduct>
+  <p *ngIf="errorMessage">{{ errorMessage }}</p>
+  <p *ngIf="!errorMessage">Aucun produit à afficher.</p>
+  <button (click)="backToList()">Retour à la liste</button>
+</ng-template>

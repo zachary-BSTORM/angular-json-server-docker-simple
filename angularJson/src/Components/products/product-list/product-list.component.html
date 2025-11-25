@@ -1,0 +1,31 @@
+<div class="product-list">
+  <h2>Liste des produits</h2>
+  
+  <table *ngIf="products; else noProducts" border="1" cellpadding="5" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Description</th>
+        <th>Prix</th>
+        <th>Stock</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let product of products">
+        <td>{{ product.name }}</td>
+        <td>{{ product.description }}</td>
+        <td>{{ product.price | currency:'EUR' }}</td>
+        <td>{{ product.stock }}</td>
+        <td>
+            <button (click)="update(product.id)">Update</button>
+          <button (click)="deleteProduct(product.id)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <ng-template #noProducts>
+    <p>Aucun produit disponible.</p>
+  </ng-template>
+</div>

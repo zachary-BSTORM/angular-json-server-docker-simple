@@ -1,0 +1,19 @@
+<h2>Ajouter un produit</h2>
+<form (ngSubmit)="addProduct()">
+  <label for="name">Nom :</label>
+  <input id="name" type="text" [(ngModel)]="product.name" name="name" required />
+
+  <label for="description">Description :</label>
+  <textarea id="description" [(ngModel)]="product.description" name="description"></textarea>
+
+  <label for="price">Prix :</label>
+  <input id="price" type="number" [(ngModel)]="product.price" name="price" min="0" />
+
+  <label for="stock">Stock :</label>
+  <input id="stock" type="number" [(ngModel)]="product.stock" name="stock" min="0" />
+
+  <label for="imageUrl">URL de l’image :</label>
+  <input id="imageUrl" type="text" [(ngModel)]="product.imageUrl" name="imageUrl" />
+
+  <button type="submit">Ajouter</button>
+</form>
